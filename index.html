@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>слишком крутой хаб</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span>слишком крутой хаб</span>
+      <img class="brand-pic" src="images/75d7311ab40f18b059be1cf0d73eb2f9.jpg" alt="человек в кресле">
+    </div>
+    <div class="mascot"><img src="images/250px-Medic_taunt_laugh.png" alt="Медик из Team Fortress 2"></div>
+    <div class="money">деньги: <b id="money">2 тенге</b></div>
+    <div class="account">
+      <button class="blue" id="accountBtn">аккаунт</button>
+      <button class="red" id="logoutBtn">выйти</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="home-screen">
+      <button class="arrow" id="prevMode" aria-label="предыдущий режим">‹</button>
+      <div class="mode-card">
+        <div class="mode-heading">режим:</div>
+        <div class="mode-name" id="modeName">генератор слов</div>
+        <div class="mode-meta">
+          <div>сложность: <span id="modeDifficulty">0</span>/10</div>
+          <div>награда: <span id="modeReward">0</span> тенге</div>
+        </div>
+        <button class="start-mode" id="startMode">начать</button>
+      </div>
+      <button class="arrow" id="nextMode" aria-label="следующий режим">›</button>
+      <button class="donate" id="donateBtn">донат</button>
+      <button class="settings" id="settingsBtn" title="настройки">⚙</button>
+    </section>
+
+    <section id="gameScreen" class="game-screen hidden">
+      <div class="game-top">
+        <button class="back" id="backBtn">вернуться</button>
+        <h1 id="gameTitle">генератор слов</h1>
+        <button class="cart hidden" id="cartBtn">корзина <span id="cartCount">0</span></button>
+      </div>
+      <div id="gameContent" class="game-content"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">×</button>
+      <h2 id="modalTitle">информация</h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer>слишком крутой хаб - все права были зарейдены китайцами</footer>
+  <script src="script.js"></script>
+</body>
+</html>
